@@ -1,0 +1,1017 @@
+{
+  "bankVersion": 8,
+  "releasedTimedSets": 2,
+  "minAppVersion": 1,
+  "note": "Sample bank for development: original items in the six kinds of DİM's 2026 sample paper (Magistr N2). Built by tools/sample_items.py, which checks every drawn and puzzle answer by code; verbal items still need a fluent reader.",
+  "types": [
+    {
+      "id": "sozlu",
+      "name": "Sözlü məntiq",
+      "perTimedSet": 5
+    },
+    {
+      "id": "ededi",
+      "name": "Ədədi qanunauyğunluq",
+      "perTimedSet": 5
+    },
+    {
+      "id": "riyazi",
+      "name": "Riyazi məsələlər",
+      "perTimedSet": 4
+    },
+    {
+      "id": "analitik",
+      "name": "Analitik təfəkkür",
+      "perTimedSet": 4
+    },
+    {
+      "id": "fiqur",
+      "name": "Fiqurlar",
+      "perTimedSet": 4
+    },
+    {
+      "id": "feza",
+      "name": "Fəza təsəvvürü",
+      "perTimedSet": 3
+    }
+  ],
+  "groups": [
+    {
+      "id": "ededi-g1",
+      "text": "Cədvəlin hər sütununda eyni qanunauyğunluq var. Tapşırığı cədvələ əsasən yerinə yetirin.",
+      "table": [
+        [
+          "4",
+          "7",
+          "6",
+          "9",
+          "Y",
+          "5"
+        ],
+        [
+          "3",
+          "5",
+          "8",
+          "X",
+          "6",
+          "4"
+        ],
+        [
+          "11",
+          "19",
+          "20",
+          "25",
+          "30",
+          "Z"
+        ]
+      ]
+    },
+    {
+      "id": "analitik-g1",
+      "text": "Ofisdə beş işçi — Aysel, Bəhruz, Cəmilə, Davud və Emin — iş həftəsinin beş günü növbətçilik edir. Hər gün bir nəfər növbətçidir, hər işçi həftədə bir dəfə növbətçi olur.\n• Davud çərşənbə günü növbətçidir.\n• Aysel Bəhruzdan əvvəlki günlərin birində növbətçidir.\n• Cəmilə ilə Emin qonşu günlərdə növbətçi olmur.\n• Emin bazar ertəsi növbətçi deyil."
+    }
+  ],
+  "items": [
+    {
+      "id": "sozlu-001",
+      "type": "sozlu",
+      "difficulty": 1,
+      "format": "choice",
+      "stem": "Kitab : oxumaq = Qələm : ?",
+      "options": [
+        "kağız",
+        "yazmaq",
+        "mürəkkəb",
+        "dəftər",
+        "müəllim"
+      ],
+      "answer": "B",
+      "explanation": "Birinci cütlükdə əşya və onun əsas işi verilib: kitabı oxuyurlar. Qələmlə yazırlar, deməli cavab «yazmaq»dır. «Kağız», «mürəkkəb» və «dəftər» qələmlə bağlıdır, amma onun işi deyil.",
+      "rule": "Analogiyada birinci cütlüyün əlaqəsini bir cümlə ilə de, sonra eyni cümləni ikinci cütlüyə tətbiq et."
+    },
+    {
+      "id": "sozlu-002",
+      "type": "sozlu",
+      "difficulty": 1,
+      "format": "choice",
+      "stem": "Hansı söz digərlərindən fərqlənir?",
+      "options": [
+        "qızılgül",
+        "lalə",
+        "bənövşə",
+        "palıd",
+        "nərgiz"
+      ],
+      "answer": "D",
+      "explanation": "Qızılgül, lalə, bənövşə və nərgiz güldür, palıd isə ağacdır.",
+      "rule": "Fərqli olanı tapmaq üçün qalan dördünü birləşdirən ümumi əlaməti axtar."
+    },
+    {
+      "id": "sozlu-003",
+      "type": "sozlu",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "Həkim : xəstəxana = Müəllim : ?",
+      "options": [
+        "şagird",
+        "dərslik",
+        "məktəb",
+        "lövhə",
+        "imtahan"
+      ],
+      "answer": "C",
+      "explanation": "Həkim xəstəxanada işləyir, müəllim isə məktəbdə. Əlaqə «peşə sahibi və iş yeri»dir. Şagird, dərslik, lövhə və imtahan müəllimlə bağlıdır, amma iş yeri deyil.",
+      "rule": "Variantlarda mövzuca yaxın, amma əlaqəsi fərqli sözlər çox olur; əlaqənin növünü yoxla."
+    },
+    {
+      "id": "sozlu-004",
+      "type": "sozlu",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "Soyuq : isti = Qaranlıq : ?",
+      "options": [
+        "gecə",
+        "kölgə",
+        "qara",
+        "axşam",
+        "işıqlı"
+      ],
+      "answer": "E",
+      "explanation": "«Soyuq» və «isti» əks mənalı sözlərdir. «Qaranlıq» sözünün əks mənalısı «işıqlı»dır. «Gecə», «kölgə», «qara» və «axşam» qaranlıqla bağlıdır, amma onun əksi deyil.",
+      "rule": "Əks mənalı cütlükdə cavab da əks mənalı olmalıdır, sadəcə mövzuca yaxın yox."
+    },
+    {
+      "id": "sozlu-005",
+      "type": "sozlu",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "Birinci üçlükdəki məntiqi əlaqəyə uyğun olaraq ikinci üçlüyü tamamlayın.\nfırça – alət – rəssamlıq\nskalpel – alət – ?",
+      "options": [
+        "həkim",
+        "xəstəxana",
+        "cərrahiyyə",
+        "dərman",
+        "bıçaq"
+      ],
+      "answer": "C",
+      "explanation": "Birinci üçlükdə əşya, onun növü və işlədildiyi sahə verilib: fırça rəssamlıqda işlədilən alətdir. Skalpel cərrahiyyədə işlədilən alətdir. «Həkim» bu aləti işlədən şəxsdir, «xəstəxana» isə yerdir, sahə deyil.",
+      "rule": "Üçlük analogiyada hər mövqeyin rolunu adlandır: əşya – növ – sahə; cavab eyni rolda olmalıdır."
+    },
+    {
+      "id": "sozlu-006",
+      "type": "sozlu",
+      "difficulty": 1,
+      "format": "choice",
+      "stem": "Səhifə : kitab = Pillə : ?",
+      "options": [
+        "ayaq",
+        "mərtəbə",
+        "nərdivan",
+        "qalxmaq",
+        "hündürlük"
+      ],
+      "answer": "C",
+      "explanation": "Səhifə kitabın hissəsidir. Eyni əlaqə: pillə nərdivanın hissəsidir. «Mərtəbə» binanın hissəsidir, pillənin bütövü deyil; «qalxmaq» pillə ilə edilən hərəkətdir, «ayaq» isə pilləyə basan orqandır.",
+      "rule": "Analogiyada əvvəlcə əlaqəni adlandır (hissə – bütöv, alət – iş, səbəb – nəticə), sonra yalnız eyni əlaqəni axtar."
+    },
+    {
+      "id": "sozlu-007",
+      "type": "sozlu",
+      "difficulty": 1,
+      "format": "choice",
+      "stem": "Hansı söz digərlərindən fərqlənir?",
+      "options": [
+        "qram",
+        "kiloqram",
+        "ton",
+        "milliqram",
+        "kilometr"
+      ],
+      "answer": "E",
+      "explanation": "Qram, kiloqram, ton və milliqram kütlə vahidləridir. Kilometr isə uzunluq vahididir. «Kilo-» hissəsi kiloqramda da var, amma ölçülən kəmiyyət fərqlidir.",
+      "rule": "«Hansı fərqlənir» sualında dördünü birləşdirən ortaq əlaməti tap; oxşar səslənən hissəyə aldanma."
+    },
+    {
+      "id": "sozlu-008",
+      "type": "sozlu",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "Zəlzələ : dağıntı = Quraqlıq : ?",
+      "options": [
+        "məhsulsuzluq",
+        "yağış",
+        "günəş",
+        "yay",
+        "torpaq"
+      ],
+      "answer": "A",
+      "explanation": "Birinci cütlükdə hadisə və onun nəticəsi verilib: zəlzələ dağıntıya səbəb olur. Quraqlığın nəticəsi məhsulsuzluqdur. «Yağış» quraqlığın əksidir; «günəş» və «yay» quraqlıqla bağlıdır, amma onun nəticəsi deyil.",
+      "rule": "Səbəb – nəticə analogiyasında istiqaməti yoxla: cavab səbəb yox, nəticə olmalıdır."
+    },
+    {
+      "id": "sozlu-009",
+      "type": "sozlu",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "«Bəstəkar – simfoniya» cütlüyündəki əlaqəyə uyğun cütlüyü seçin.",
+      "options": [
+        "rəssam – fırça",
+        "aktyor – səhnə",
+        "oxucu – kitab",
+        "şair – şeir",
+        "dərzi – parça"
+      ],
+      "answer": "D",
+      "explanation": "Bəstəkar simfoniyanı yaradır: yaradıcı və onun əsəri. Şair də şeiri yaradır. Fırça rəssamın alətidir, səhnə aktyorun iş yeridir, oxucu kitabı yaratmır, parça isə dərzinin materialıdır.",
+      "rule": "Cütlük seçəndə verilmiş əlaqəni cümlə ilə de («X Y-ni yaradır») və bu cümləni hər variantda yoxla."
+    },
+    {
+      "id": "sozlu-010",
+      "type": "sozlu",
+      "difficulty": 2,
+      "format": "order",
+      "stem": "Çörəyin süfrəyə gəlməsi üçün aşağıdakı mərhələlər lazımdır. Mərhələlərin nömrələrini baş vermə ardıcıllığı ilə yazın.",
+      "rows": [
+        "1-ci",
+        "2-ci",
+        "3-cü",
+        "4-cü",
+        "5-ci"
+      ],
+      "options": [
+        "Un üyüdülür.",
+        "Xəmir yoğrulur.",
+        "Buğda əkilir.",
+        "Çörək bişirilir.",
+        "Taxıl biçilir."
+      ],
+      "answer": "35124",
+      "explanation": "Əvvəlcə buğda əkilir (3), yetişəndə taxıl biçilir (5), dəndən un üyüdülür (1), undan xəmir yoğrulur (2), sonda çörək bişirilir (4). Ardıcıllıq: 3, 5, 1, 2, 4.",
+      "rule": "Proses ardıcıllığında hər mərhələ üçün «bundan əvvəl nə olmalıdır?» sualını ver."
+    },
+    {
+      "id": "ededi-001",
+      "type": "ededi",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "Cədvəldə X əvəzinə hansı ədəd olmalıdır?",
+      "group": "ededi-g1",
+      "options": [
+        "5",
+        "6",
+        "8",
+        "9",
+        "7"
+      ],
+      "answer": "E",
+      "explanation": "Hər sütunda alt ədəd üst ədədin iki mislinə orta ədədi əlavə etməklə alınır: 2 × 4 + 3 = 11, 2 × 7 + 5 = 19. Dördüncü sütunda 2 × 9 + X = 25, deməli X = 7.",
+      "rule": "Cədvəldə qanunauyğunluğu tam məlum sütunlarda tap, ən azı iki sütunda yoxla, sonra naməlum sütuna tətbiq et."
+    },
+    {
+      "id": "ededi-002",
+      "type": "ededi",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "Y − X fərqi neçədir?",
+      "group": "ededi-g1",
+      "options": [
+        "5",
+        "3",
+        "4",
+        "6",
+        "7"
+      ],
+      "answer": "A",
+      "explanation": "Qayda: alt = 2 × üst + orta. Beşinci sütunda 2 × Y + 6 = 30, deməli Y = 12. Dördüncü sütundan X = 7. Y − X = 12 − 7 = 5.",
+      "rule": "Cədvəldə qanunauyğunluğu tam məlum sütunlarda tap, ən azı iki sütunda yoxla, sonra naməlum sütuna tətbiq et."
+    },
+    {
+      "id": "ededi-003",
+      "type": "ededi",
+      "difficulty": 3,
+      "format": "number",
+      "stem": "X + Y + Z cəmini tapın.",
+      "group": "ededi-g1",
+      "answer": "33",
+      "explanation": "X = 7 (2 × 9 + X = 25), Y = 12 (2 × Y + 6 = 30), Z = 2 × 5 + 4 = 14. Cəm: 7 + 12 + 14 = 33.",
+      "rule": "Cədvəldə qanunauyğunluğu tam məlum sütunlarda tap, ən azı iki sütunda yoxla, sonra naməlum sütuna tətbiq et."
+    },
+    {
+      "id": "ededi-004",
+      "type": "ededi",
+      "difficulty": 1,
+      "format": "choice",
+      "stem": "Ardıcıllığı davam etdirin: 2, 6, 18, 54, ?",
+      "options": [
+        "108",
+        "148",
+        "162",
+        "216",
+        "72"
+      ],
+      "answer": "C",
+      "explanation": "Hər hədd əvvəlkinin 3 mislidir: 54 × 3 = 162.",
+      "rule": "Əvvəlcə qonşu hədlərin fərqinə, sonra nisbətinə bax."
+    },
+    {
+      "id": "ededi-005",
+      "type": "ededi",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "Ardıcıllığı davam etdirin: 3, 7, 15, 31, ?",
+      "options": [
+        "47",
+        "55",
+        "62",
+        "63",
+        "64"
+      ],
+      "answer": "D",
+      "explanation": "Hər hədd əvvəlkinin 2 mislindən 1 çoxdur: 31 × 2 + 1 = 63. Fərqlər də (4, 8, 16, 32) ikiqat artır.",
+      "rule": "Fərqlər ikiqat artırsa, qayda «2-yə vur və sabit əlavə et» ola bilər."
+    },
+    {
+      "id": "ededi-006",
+      "type": "ededi",
+      "difficulty": 1,
+      "format": "choice",
+      "stem": "Ardıcıllığı davam etdirin: 1, 4, 9, 16, 25, ?",
+      "options": [
+        "30",
+        "36",
+        "34",
+        "49",
+        "35"
+      ],
+      "answer": "B",
+      "explanation": "Bunlar ardıcıl natural ədədlərin kvadratlarıdır: 1², 2², …, 5². Növbəti 6² = 36.",
+      "rule": "1, 4, 9, 16 görəndə kvadratları, 1, 8, 27 görəndə kubları yoxla."
+    },
+    {
+      "id": "ededi-007",
+      "type": "ededi",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "Ardıcıllığı davam etdirin: 5, 8, 13, 20, 29, ?",
+      "options": [
+        "40",
+        "38",
+        "39",
+        "41",
+        "42"
+      ],
+      "answer": "A",
+      "explanation": "Fərqlər 3, 5, 7, 9-dur, yəni hər dəfə 2 artır. Növbəti fərq 11-dir: 29 + 11 = 40.",
+      "rule": "Fərqlər sabit deyilsə, fərqlərin fərqinə bax."
+    },
+    {
+      "id": "ededi-008",
+      "type": "ededi",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "Ardıcıllığı davam etdirin: 2, 10, 4, 20, 8, 40, ?",
+      "options": [
+        "80",
+        "16",
+        "48",
+        "32",
+        "12"
+      ],
+      "answer": "B",
+      "explanation": "Ardıcıllıqda iki ardıcıllıq növbələşir: tək yerlərdə 2, 4, 8 (hər dəfə 2 dəfə artır), cüt yerlərdə 10, 20, 40. Yeddinci yer tək yerdir, ona görə 8 × 2 = 16. 80 cüt yerdəki növbəti hədd olardı.",
+      "rule": "Ardıcıllıq qarışıq görünürsə, tək və cüt yerlərdəki hədləri ayrıca yaz."
+    },
+    {
+      "id": "ededi-009",
+      "type": "ededi",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "Azərbaycan əlifbasının hərflərindən qurulmuş ardıcıllığı davam etdirin: A, C, E, Ğ, J, ?",
+      "options": [
+        "N",
+        "Ö",
+        "M",
+        "P",
+        "O"
+      ],
+      "answer": "E",
+      "explanation": "Əlifbada hərflərin yeri: A – 1, C – 3, E – 6, Ğ – 10, J – 15. Fərqlər 2, 3, 4, 5-dir, növbəti fərq 6 olmalıdır: 15 + 6 = 21, bu isə O hərfidir.",
+      "rule": "Hərf ardıcıllığında hərfləri əlifbadakı sıra nömrələri ilə əvəz et. Azərbaycan əlifbasında 32 hərf var; Ç, Ə, Ğ, X, İ, Q, Ö, Ş, Ü hərflərinin yerinə diqqət et."
+    },
+    {
+      "id": "ededi-010",
+      "type": "ededi",
+      "difficulty": 3,
+      "format": "choice",
+      "stem": "Ardıcıllıqda bir ədəd qanunauyğunluğu pozur. O hansıdır?\n2, 5, 11, 23, 46, 95",
+      "options": [
+        "5",
+        "11",
+        "23",
+        "46",
+        "95"
+      ],
+      "answer": "D",
+      "explanation": "Qayda: hər ədəd əvvəlkinin 2 mislindən 1 çoxdur: 2 → 5 → 11 → 23 → 47 → 95. 46 yerinə 47 olmalıdır; 95 isə düzgün ədəddən alınır: 2 × 47 + 1 = 95.",
+      "rule": "Səhv ədədi tapmaq üçün qaydanı ilk hədlərdən çıxar və hər addımda yoxla; səhv ədəddən sonrakı hədd düzgün ədədə uyğun gəlir."
+    },
+    {
+      "id": "ededi-011",
+      "type": "ededi",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "Hər sətirdə üçüncü ədəd ilk iki ədəddən eyni qayda ilə alınır.\n4, 3 → 13\n5, 2 → 11\n2, 6 → 13\n7, 3 → ?",
+      "options": [
+        "21",
+        "16",
+        "22",
+        "24",
+        "23"
+      ],
+      "answer": "C",
+      "explanation": "Qayda: birinci ədədi ikinciyə vurub 1 əlavə et: 4 × 3 + 1 = 13, 5 × 2 + 1 = 11, 2 × 6 + 1 = 13. Deməli 7 × 3 + 1 = 22. «Birinci + 3 × ikinci» qaydası ilk iki sətrə uyğun gəlir, amma üçüncü sətirdə 20 verir.",
+      "rule": "Qaydanı ən azı üç sətirdə yoxla: iki sətrə uyğun gələn qayda üçüncüdə poza bilər."
+    },
+    {
+      "id": "riyazi-001",
+      "type": "riyazi",
+      "difficulty": 1,
+      "format": "choice",
+      "stem": "Qiyməti 80 manat olan məhsula 25% endirim edildi. Yeni qiymət neçə manatdır?",
+      "options": [
+        "55",
+        "64",
+        "65",
+        "70",
+        "60"
+      ],
+      "answer": "E",
+      "explanation": "25% endirimdən sonra qiymətin 75%-i qalır: 80 × 0,75 = 60 manat.",
+      "rule": "x% endirimdən sonra qiyməti (100 − x)%-ə vur."
+    },
+    {
+      "id": "riyazi-002",
+      "type": "riyazi",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "Sinifdə oğlanların sayının qızların sayına nisbəti 3 : 5-dir. Sinifdə 32 şagird varsa, neçə oğlan var?",
+      "options": [
+        "10",
+        "15",
+        "18",
+        "12",
+        "20"
+      ],
+      "answer": "D",
+      "explanation": "3 + 5 = 8 hissə var, hər hissə 32 : 8 = 4 şagirddir. Oğlanlar 3 hissədir: 3 × 4 = 12.",
+      "rule": "Nisbətdə əvvəlcə hissələri topla, sonra cəmi hissə sayına böl."
+    },
+    {
+      "id": "riyazi-003",
+      "type": "riyazi",
+      "difficulty": 3,
+      "format": "choice",
+      "stem": "Məhsulun qiyməti əvvəlcə 20% artırıldı, sonra 20% azaldıldı. Son qiymət ilkin qiymətə nisbətən necə dəyişdi?",
+      "options": [
+        "dəyişmədi",
+        "4% artdı",
+        "4% azaldı",
+        "2% azaldı",
+        "40% azaldı"
+      ],
+      "answer": "C",
+      "explanation": "1,2 × 0,8 = 0,96, yəni son qiymət ilkin qiymətin 96%-idir və 4% azalıb. İkinci 20% daha böyük məbləğdən hesablandığı üçün artım və azalma bir-birini ləğv etmir.",
+      "rule": "Ardıcıl faiz dəyişmələrini toplama, əmsalları vur: (1 + a) × (1 − b)."
+    },
+    {
+      "id": "riyazi-004",
+      "type": "riyazi",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "Bir ədədin 30%-i 45-dir. Bu ədədin 60%-i neçədir?",
+      "options": [
+        "90",
+        "75",
+        "80",
+        "135",
+        "150"
+      ],
+      "answer": "A",
+      "explanation": "60% 30%-in iki mislidir, ona görə cavab 45 × 2 = 90. Yoxlama: ədəd 45 : 0,3 = 150-dir, onun 60%-i 90-dır.",
+      "rule": "Faizlər arasında sadə nisbət varsa, ədədin özünü tapmadan hesabla."
+    },
+    {
+      "id": "riyazi-005",
+      "type": "riyazi",
+      "difficulty": 1,
+      "format": "choice",
+      "stem": "Mağazanın 4 günlük satışı:\nBazar ertəsi – 120 manat\nÇərşənbə axşamı – 150 manat\nÇərşənbə – 90 manat\nCümə axşamı – 140 manat\n\nOrta gündəlik satış neçə manatdır?",
+      "options": [
+        "120",
+        "125",
+        "130",
+        "135",
+        "140"
+      ],
+      "answer": "B",
+      "explanation": "Cəm: 120 + 150 + 90 + 140 = 500. Orta: 500 : 4 = 125 manat.",
+      "rule": "Orta qiymət = cəm : say. Cəmi iki dəfə yoxla, səhvlərin çoxu toplamada olur."
+    },
+    {
+      "id": "riyazi-006",
+      "type": "riyazi",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "Universitetdə 400 tələbə var. Onların 35%-i hüquq, 25%-i iqtisadiyyat, qalanı mühəndislik fakültəsində oxuyur. Mühəndislik fakültəsində neçə tələbə var?",
+      "options": [
+        "100",
+        "140",
+        "160",
+        "180",
+        "240"
+      ],
+      "answer": "C",
+      "explanation": "Mühəndislik payı 100% − 35% − 25% = 40%-dir. 400 × 0,4 = 160.",
+      "rule": "«Qalanı» soruşulanda əvvəlcə qalan faizi tap, sonra ümumi saya vur."
+    },
+    {
+      "id": "riyazi-007",
+      "type": "riyazi",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "Şirkətin illik gəliri:\n2023 – 200 min manat\n2024 – 250 min manat\n2025 – 300 min manat\n\n2023-cü ildən 2025-ci ilə qədər gəlir neçə faiz artıb?",
+      "options": [
+        "50%",
+        "25%",
+        "40%",
+        "100%",
+        "150%"
+      ],
+      "answer": "A",
+      "explanation": "Artım 300 − 200 = 100 min manatdır. Bu, başlanğıc məbləğin 100 : 200 = 0,5, yəni 50%-idir.",
+      "rule": "Neçə faiz artdığını tapmaq üçün artımı başlanğıc qiymətə böl, son qiymətə yox."
+    },
+    {
+      "id": "riyazi-008",
+      "type": "riyazi",
+      "difficulty": 3,
+      "format": "number",
+      "stem": "İki qrupun nəticələri:\nA qrupu – 12 nəfər, orta bal 70\nB qrupu – 8 nəfər, orta bal 80\n\nHər iki qrupun birlikdə orta balı neçədir? Cavabı ədəd kimi yazın.",
+      "answer": "74",
+      "explanation": "Balların cəmi: 12 × 70 + 8 × 80 = 840 + 640 = 1480. Nəfər sayı 20-dir. Ümumi orta: 1480 : 20 = 74. 75 səhvdir, çünki qruplar eyni ölçüdə deyil.",
+      "rule": "Qrupların ortasını birləşdirəndə sadə orta yox, çəkili orta götür."
+    },
+    {
+      "id": "riyazi-009",
+      "type": "riyazi",
+      "difficulty": 2,
+      "format": "number",
+      "stem": "Sinifdə 32 şagird var. Onlardan 20-si şahmat, 15-i dama oynayır, 5 nəfər isə heç birini oynamır. Neçə şagird yalnız şahmat oynayır?",
+      "answer": "12",
+      "explanation": "Ən azı bir oyun oynayanlar 32 − 5 = 27 nəfərdir. 20 + 15 = 35, deməli 35 − 27 = 8 nəfər hər ikisini oynayır. Yalnız şahmat oynayanlar: 20 − 8 = 12.",
+      "rule": "İki çoxluğun kəsişməsi = A + B − (ən azı birinə daxil olanlar)."
+    },
+    {
+      "id": "riyazi-010",
+      "type": "riyazi",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "Usta bir işi 6 saata, şagirdi isə 12 saata görə bilər. Birlikdə işləsələr, bu işi neçə saata görərlər?",
+      "options": [
+        "4",
+        "9",
+        "6",
+        "3",
+        "8"
+      ],
+      "answer": "A",
+      "explanation": "Usta saatda işin 1/6 hissəsini, şagird 1/12 hissəsini görür. Birlikdə saatda 1/6 + 1/12 = 3/12 = 1/4 hissə görürlər, deməli bütün iş 4 saata bitir. 9 saat (vaxtların ortası) səhvdir: birlikdə işləyəndə iş hər birinin tək vaxtından tez bitir.",
+      "rule": "Birgə iş məsələsində vaxtları yox, saatlıq məhsuldarlıqları (1/t) topla."
+    },
+    {
+      "id": "riyazi-011",
+      "type": "riyazi",
+      "difficulty": 3,
+      "format": "number",
+      "stem": "İki şəhər arasındakı məsafə 360 km-dir. Avtomobil birinci şəhərdən ikinciyə 90 km/saat, geri isə 60 km/saat sürətlə gedib. Bütün yol boyu orta sürət neçə km/saat olub? Cavabı ədəd kimi yazın.",
+      "answer": "72",
+      "explanation": "Gediş 360 : 90 = 4 saat, qayıdış 360 : 60 = 6 saat çəkib. Ümumi yol 720 km, ümumi vaxt 10 saatdır: 720 : 10 = 72 km/saat. 75 səhvdir: sürətlərin sadə ortası yalnız hər sürətlə eyni vaxt gedəndə doğrudur.",
+      "rule": "Orta sürət = ümumi yol : ümumi vaxt; sürətlərin ədədi ortasını götürmə."
+    },
+    {
+      "id": "riyazi-012",
+      "type": "riyazi",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "Ata 40, oğlu isə 10 yaşındadır. Neçə ildən sonra ata oğlundan 3 dəfə böyük olacaq?",
+      "options": [
+        "5",
+        "10",
+        "3",
+        "15",
+        "20"
+      ],
+      "answer": "A",
+      "explanation": "x ildən sonra: 40 + x = 3 × (10 + x), yəni 40 + x = 30 + 3x, buradan 2x = 10 və x = 5. Yoxlama: 5 ildən sonra ata 45, oğlu 15 yaşında olacaq, 45 = 3 × 15.",
+      "rule": "Yaş məsələsində hər iki şəxsin yaşına eyni sayda il əlavə et; yaş fərqi heç vaxt dəyişmir."
+    },
+    {
+      "id": "riyazi-013",
+      "type": "riyazi",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "300 qram 20%-li duz məhlulu var. Ona 100 qram su əlavə edildi. Yeni məhlulda duz neçə faizdir?",
+      "options": [
+        "10%",
+        "20%",
+        "15%",
+        "16%",
+        "25%"
+      ],
+      "answer": "C",
+      "explanation": "Məhlulda 300 × 0,2 = 60 qram duz var. Su əlavə edəndə duzun miqdarı dəyişmir, məhlulun kütləsi isə 400 qram olur. 60 : 400 = 0,15, yəni 15%.",
+      "rule": "Məhlul məsələsində əvvəlcə dəyişməyən hissənin (duzun) kütləsini tap, sonra onu yeni ümumi kütləyə böl."
+    },
+    {
+      "id": "analitik-001",
+      "type": "analitik",
+      "difficulty": 1,
+      "format": "choice",
+      "stem": "Bütün kitabxanaçılar kitab oxuyur. Rəna kitabxanaçıdır. Hansı mütləq doğrudur?",
+      "options": [
+        "Rəna kitab oxuyur.",
+        "Kitab oxuyan hər kəs kitabxanaçıdır.",
+        "Rəna yalnız kitab oxuyur.",
+        "Rəna kitab yazır.",
+        "Heç bir kitabxanaçı jurnal oxumur."
+      ],
+      "answer": "A",
+      "explanation": "Rəna kitabxanaçılar qrupuna daxildir, bütün kitabxanaçılar isə kitab oxuyur. Qalan variantlar şərtlərdə deyilməyən fikirləri iddia edir.",
+      "rule": "«Mütləq doğrudur» sualında yalnız şərtlərdən birbaşa çıxan nəticəni seç; ağlabatan görünən, amma deyilməyən fikirləri at."
+    },
+    {
+      "id": "analitik-002",
+      "type": "analitik",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "Bəzi tələbələr idmançıdır. Bütün idmançılar səhər tezdən oyanır. Hansı mütləq doğrudur?",
+      "options": [
+        "Bütün tələbələr səhər tezdən oyanır.",
+        "Səhər tezdən oyanan hər kəs idmançıdır.",
+        "Heç bir tələbə səhər tezdən oyanmır.",
+        "Bütün idmançılar tələbədir.",
+        "Bəzi tələbələr səhər tezdən oyanır."
+      ],
+      "answer": "E",
+      "explanation": "İdmançı olan tələbələr də səhər tezdən oyanır, deməli ən azı bəzi tələbələr səhər tezdən oyanır. «Bütün tələbələr» demək olmaz, çünki yalnız bəziləri idmançıdır.",
+      "rule": "«Bəzi A B-dir» və «bütün B C-dir» birlikdə yalnız «bəzi A C-dir» nəticəsini verir."
+    },
+    {
+      "id": "analitik-003",
+      "type": "analitik",
+      "difficulty": 1,
+      "format": "choice",
+      "stem": "Anar Elçindən uzundur. Elçin Fuaddan uzundur. Fuad Kənandan uzundur. Ən qısa kimdir?",
+      "options": [
+        "Anar",
+        "Elçin",
+        "Fuad",
+        "Kənan",
+        "Müəyyən etmək olmaz"
+      ],
+      "answer": "D",
+      "explanation": "Sıra belədir: Anar > Elçin > Fuad > Kənan. Ən qısa Kənandır.",
+      "rule": "Müqayisə zəncirini bir xətt üzərində yaz, sonra iki ucu oxu."
+    },
+    {
+      "id": "analitik-004",
+      "type": "analitik",
+      "difficulty": 3,
+      "format": "choice",
+      "stem": "Əgər yağış yağırsa, yol yaş olur. Yol yaş deyil. Hansı mütləq doğrudur?",
+      "options": [
+        "Yağış yağır.",
+        "Yağış yağmır.",
+        "Hava günəşlidir.",
+        "Bir azdan yağış yağacaq.",
+        "Heç bir nəticə çıxarmaq olmaz."
+      ],
+      "answer": "B",
+      "explanation": "Yağış yağsaydı, yol yaş olardı. Yol yaş olmadığı üçün yağış yağmır. Havanın günəşli olması və gələcək barədə şərtlərdə heç nə deyilmir.",
+      "rule": "«Əgər A, onda B» və «B deyil» birlikdə «A deyil» nəticəsini verir."
+    },
+    {
+      "id": "analitik-005",
+      "type": "analitik",
+      "difficulty": 3,
+      "format": "select",
+      "stem": "Altı dost — Aydın, Bahar, Cavid, Dəniz, Elnur və Fidan — üzgüçülük, şahmat və tennis bölmələrinə gedir. Hər bölməyə iki nəfər gedir, hər kəs yalnız bir bölməyə.\n• Aydın və Bahar eyni bölməyə gedirlər.\n• Cavid şahmata getmir.\n• Dəniz tennisə gedir.\n• Elnur və Fidan müxtəlif bölmələrə gedirlər.\n\nHansı mülahizələr mütləq doğrudur?",
+      "options": [
+        "Aydın şahmata gedir.",
+        "Cavid üzgüçülüyə gedir.",
+        "Elnur tennisə gedir.",
+        "Fidan Cavidlə eyni bölməyə gedir.",
+        "Dəniz Elnur və ya Fidanla eyni bölməyə gedir."
+      ],
+      "answer": "125",
+      "explanation": "Aydın və Bahar bir bölməni tam doldurur. Tennisdə Dəniz olduğu üçün onlar tennisə gedə bilməz. Üzgüçülüyə getsəydilər, şahmatda iki yer qalardı; Cavid şahmata getmədiyi üçün Elnur və Fidan ikisi də şahmata düşərdi, bu isə qadağandır. Deməli Aydın və Bahar şahmata, Cavid üzgüçülüyə gedir, Elnur və Fidandan biri tennisdə Dənizlə, digəri üzgüçülükdə Cavidlə olur. 1, 2 və 5 hər iki halda doğrudur, 3 və 4 isə yalnız birində.",
+      "rule": "«Mütləq doğrudur» sualında bütün mümkün halları tap və yalnız hamısında doğru olan mülahizəni seç."
+    },
+    {
+      "id": "analitik-006",
+      "type": "analitik",
+      "difficulty": 2,
+      "format": "order",
+      "stem": "Stansiyadan dörd qatar — Bakı, Gəncə, Şəki və Lənkəran qatarı — bir-birinin ardınca yola düşür.\n• Gəncə qatarı Bakı qatarından sonra yola düşür, amma dərhal sonra yox.\n• Lənkəran qatarı sonuncu yola düşmür.\n• Şəki qatarı Lənkəran qatarından dərhal sonra yola düşür.\n\nQatarların aşağıdakı nömrələrini yola düşmə ardıcıllığı ilə yazın.",
+      "rows": [
+        "1-ci",
+        "2-ci",
+        "3-cü",
+        "4-cü"
+      ],
+      "options": [
+        "Bakı",
+        "Gəncə",
+        "Şəki",
+        "Lənkəran"
+      ],
+      "answer": "1432",
+      "explanation": "Lənkəran və Şəki qatarları yan-yana gedir: əvvəl Lənkəran, sonra Şəki. Gəncə ilə Bakı arasında ən azı bir qatar olmalıdır. Bu yalnız Bakı birinci, Gəncə dördüncü olanda mümkündür; onda ortada Lənkəran və Şəki qalır. Ardıcıllıq: Bakı, Lənkəran, Şəki, Gəncə, yəni 1, 4, 3, 2.",
+      "rule": "Ardıcıllıq məsələsində əvvəlcə «dərhal sonra» kimi sərt şərtləri blok kimi yerləşdir, sonra qalanları yoxla."
+    },
+    {
+      "id": "analitik-007",
+      "type": "analitik",
+      "difficulty": 1,
+      "format": "choice",
+      "stem": "Heç bir balıq məməli deyil. Bütün delfinlər məməlidir. Hansı mütləq doğrudur?",
+      "options": [
+        "Bəzi delfinlər balıqdır.",
+        "Heç bir delfin balıq deyil.",
+        "Bütün məməlilər delfindir.",
+        "Bəzi balıqlar delfindir.",
+        "Heç bir məməli suda yaşamır."
+      ],
+      "answer": "B",
+      "explanation": "Delfinlərin hamısı məməlilər çoxluğunun içindədir, məməlilər isə balıqlarla kəsişmir. Deməli heç bir delfin balıq ola bilməz. Qalan variantlar ya şərtlərə ziddir, ya da şərtlərdən çıxmır (suda yaşamaq barədə şərtlərdə heç nə deyilmir).",
+      "rule": "Hökmləri dairələr kimi təsəvvür et: «heç bir» dairələri ayırır, «bütün» bir dairəni o birinin içinə qoyur."
+    },
+    {
+      "id": "analitik-008",
+      "type": "analitik",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "Beş idmançı — Elmar, Fərid, Gülnar, Həsən və İlqar — yarışda ilk beş yeri tutub; bərabər yer yoxdur.\n• İlqar üçüncü olub.\n• Elmar Gülnardan sonra, amma Fəriddən əvvəl finişə çatıb.\n• Həsən Gülnardan dərhal sonra finişə çatıb.\n\nDördüncü yeri kim tutub?",
+      "options": [
+        "Fərid",
+        "Həsən",
+        "Gülnar",
+        "Müəyyən etmək olmaz",
+        "Elmar"
+      ],
+      "answer": "E",
+      "explanation": "Həsən Gülnardan dərhal sonra gəlir, ona görə onlar qonşu yerlərdədir: 1–2 və ya 4–5 (3-cü yer İlqarındır). Gülnar 4-cü olsaydı, Elmar və Fərid ondan sonra gəlməli idi, amma yalnız 5-ci yer qalır. Deməli Gülnar 1-ci, Həsən 2-ci, Elmar 4-cü, Fərid 5-ci olub.",
+      "rule": "Yerləşdirmə məsələsində əvvəl yeri dəqiq məlum olanı qoy, sonra «dərhal sonra» kimi blokları mümkün yerlərdə sına."
+    },
+    {
+      "id": "analitik-009",
+      "type": "analitik",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "Əgər Cəmilə cümə günü növbətçidirsə, çərşənbə axşamı kim növbətçidir?",
+      "group": "analitik-g1",
+      "options": [
+        "Aysel",
+        "Bəhruz",
+        "Cəmilə",
+        "Davud",
+        "Emin"
+      ],
+      "answer": "E",
+      "explanation": "Cəmilə cümədədirsə, Emin cümə axşamı ola bilməz (qonşu gün), bazar ertəsi də ola bilməz, çərşənbə isə Davudundur; deməli Emin çərşənbə axşamı növbətçidir. Qalan bazar ertəsi və cümə axşamı Aysel ilə Bəhruza düşür, Aysel əvvəl olmalıdır.",
+      "rule": "Qrup tapşırığında əvvəl bütün mümkün halları cədvələ yaz; hər sualın əlavə şərti yalnız o sual üçündür."
+    },
+    {
+      "id": "analitik-010",
+      "type": "analitik",
+      "difficulty": 3,
+      "format": "select",
+      "stem": "Hansı mülahizələr mütləq doğrudur?",
+      "group": "analitik-g1",
+      "options": [
+        "Aysel bazar ertəsi və ya çərşənbə axşamı növbətçidir.",
+        "Cəmilə çərşənbə axşamı növbətçidir.",
+        "Bəhruz cümə axşamı və ya cümə günü növbətçidir.",
+        "Aysel Cəmilədən əvvəl növbətçidir.",
+        "Emin cümə günü növbətçidir."
+      ],
+      "answer": "13",
+      "explanation": "Bütün mümkün həftələr (bazar ertəsindən cüməyə): Aysel–Cəmilə–Davud–Bəhruz–Emin; Aysel–Emin–Davud–Bəhruz–Cəmilə; Aysel–Cəmilə–Davud–Emin–Bəhruz; Aysel–Emin–Davud–Cəmilə–Bəhruz; Cəmilə–Aysel–Davud–Bəhruz–Emin; Cəmilə–Aysel–Davud–Emin–Bəhruz. Hamısında Aysel ilk iki gündə, Bəhruz isə son iki gündədir, ona görə 1 və 3 doğrudur. Cəmilə bəzən bazar ertəsi, bəzən cümə axşamı və ya cümə olur, Emin isə bəzən çərşənbə axşamı olur, ona görə 2, 4 və 5 mütləq deyil.",
+      "rule": "Qrup tapşırığında əvvəl bütün mümkün halları cədvələ yaz; hər sualın əlavə şərti yalnız o sual üçündür."
+    },
+    {
+      "id": "analitik-011",
+      "type": "analitik",
+      "difficulty": 2,
+      "format": "order",
+      "stem": "Əgər Cəmilə cümə axşamı növbətçidirsə, işçilərin nömrələrini növbətçilik günlərinin ardıcıllığı ilə yazın (B.e. – bazar ertəsi, Ç.a. – çərşənbə axşamı, Ç. – çərşənbə, C.a. – cümə axşamı, C. – cümə).",
+      "group": "analitik-g1",
+      "rows": [
+        "B.e.",
+        "Ç.a.",
+        "Ç.",
+        "C.a.",
+        "C."
+      ],
+      "options": [
+        "Aysel",
+        "Bəhruz",
+        "Cəmilə",
+        "Davud",
+        "Emin"
+      ],
+      "answer": "15432",
+      "explanation": "Cəmilə cümə axşamıdırsa, Emin cümə ola bilməz (qonşu gün), bazar ertəsi də ola bilməz, çərşənbə isə Davudundur; deməli Emin çərşənbə axşamı növbətçidir. Bazar ertəsi və cümə Aysel ilə Bəhruza qalır, Aysel əvvəl olmalıdır. Ardıcıllıq: Aysel, Emin, Davud, Cəmilə, Bəhruz, yəni 1, 5, 4, 3, 2.",
+      "rule": "Qrup tapşırığında əvvəl bütün mümkün halları cədvələ yaz; hər sualın əlavə şərti yalnız o sual üçündür."
+    },
+    {
+      "id": "fiqur-001",
+      "type": "fiqur",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "Qanunauyğunluğu müəyyən edin və «?» əvəzinə uyğun variantı seçin.",
+      "figure": {"panels":[{"shapes":[{"poly":[36.0,24.0,56.0,24.0,56.0,56.0,72.0,56.0,72.0,76.0,36.0,76.0]}]},{"shapes":[{"poly":[80.0,32.0,80.0,52.0,48.0,52.0,48.0,68.0,28.0,68.0,28.0,32.0],"fill":"ink"}]},{"shapes":[{"poly":[72.0,76.0,52.0,76.0,52.0,44.0,36.0,44.0,36.0,24.0,72.0,24.0]}]},"?"],"arrows":true,"options":[{"shapes":[{"poly":[28.0,68.0,28.0,48.0,60.0,48.0,60.0,32.0,80.0,32.0,80.0,68.0]}]},{"shapes":[{"poly":[28.0,68.0,28.0,48.0,60.0,48.0,60.0,32.0,80.0,32.0,80.0,68.0],"fill":"ink"}]},{"shapes":[{"poly":[80.0,32.0,80.0,52.0,48.0,52.0,48.0,68.0,28.0,68.0,28.0,32.0],"fill":"ink"}]},{"shapes":[{"poly":[80.0,68.0,80.0,48.0,48.0,48.0,48.0,32.0,28.0,32.0,28.0,68.0],"fill":"ink"}]},{"shapes":[{"poly":[36.0,24.0,56.0,24.0,56.0,56.0,72.0,56.0,72.0,76.0,36.0,76.0],"fill":"ink"}]}]},
+      "answer": "B",
+      "explanation": "Fiqur hər addımda saat əqrəbi istiqamətində 90° dönür, içi isə növbə ilə dəyişir: boş, dolu, boş. Dördüncü fiqur ilk fiqurdan 270° dönmüş və içi dolu olmalıdır. Güzgü əksi olan variant səhvdir: onu döndərməklə almaq olmur.",
+      "rule": "Fiqur ardıcıllığında hər əlaməti (dönmə, rəng, yer, say) ayrıca izlə; çox vaxt iki qayda birlikdə işləyir."
+    },
+    {
+      "id": "fiqur-002",
+      "type": "fiqur",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "Qanunauyğunluğu müəyyən edin və «?» əvəzinə uyğun variantı seçin.",
+      "figure": {"panels":[{"shapes":[{"rect":[17,17,22,22],"fill":"ink"},{"rect":[39,61,22,22],"fill":"shade"},{"line":[17,17,17,83]},{"line":[17,17,83,17]},{"line":[39,17,39,83]},{"line":[17,39,83,39]},{"line":[61,17,61,83]},{"line":[17,61,83,61]},{"line":[83,17,83,83]},{"line":[17,83,83,83]}]},{"shapes":[{"rect":[39,17,22,22],"fill":"ink"},{"rect":[61,61,22,22],"fill":"shade"},{"line":[17,17,17,83]},{"line":[17,17,83,17]},{"line":[39,17,39,83]},{"line":[17,39,83,39]},{"line":[61,17,61,83]},{"line":[17,61,83,61]},{"line":[83,17,83,83]},{"line":[17,83,83,83]}]},{"shapes":[{"rect":[61,17,22,22],"fill":"ink"},{"rect":[61,39,22,22],"fill":"shade"},{"line":[17,17,17,83]},{"line":[17,17,83,17]},{"line":[39,17,39,83]},{"line":[17,39,83,39]},{"line":[61,17,61,83]},{"line":[17,61,83,61]},{"line":[83,17,83,83]},{"line":[17,83,83,83]}]},{"shapes":[{"rect":[61,39,22,22],"fill":"ink"},{"rect":[61,17,22,22],"fill":"shade"},{"line":[17,17,17,83]},{"line":[17,17,83,17]},{"line":[39,17,39,83]},{"line":[17,39,83,39]},{"line":[61,17,61,83]},{"line":[17,61,83,61]},{"line":[83,17,83,83]},{"line":[17,83,83,83]}]},"?"],"arrows":true,"options":[{"shapes":[{"rect":[39,17,22,22],"fill":"ink"},{"rect":[61,61,22,22],"fill":"shade"},{"line":[17,17,17,83]},{"line":[17,17,83,17]},{"line":[39,17,39,83]},{"line":[17,39,83,39]},{"line":[61,17,61,83]},{"line":[17,61,83,61]},{"line":[83,17,83,83]},{"line":[17,83,83,83]}]},{"shapes":[{"rect":[61,61,22,22],"fill":"ink"},{"rect":[17,17,22,22],"fill":"shade"},{"line":[17,17,17,83]},{"line":[17,17,83,17]},{"line":[39,17,39,83]},{"line":[17,39,83,39]},{"line":[61,17,61,83]},{"line":[17,61,83,61]},{"line":[83,17,83,83]},{"line":[17,83,83,83]}]},{"shapes":[{"rect":[39,61,22,22],"fill":"ink"},{"rect":[39,17,22,22],"fill":"shade"},{"line":[17,17,17,83]},{"line":[17,17,83,17]},{"line":[39,17,39,83]},{"line":[17,39,83,39]},{"line":[61,17,61,83]},{"line":[17,61,83,61]},{"line":[83,17,83,83]},{"line":[17,83,83,83]}]},{"shapes":[{"rect":[61,61,22,22],"fill":"ink"},{"rect":[39,17,22,22],"fill":"shade"},{"line":[17,17,17,83]},{"line":[17,17,83,17]},{"line":[39,17,39,83]},{"line":[17,39,83,39]},{"line":[61,17,61,83]},{"line":[17,61,83,61]},{"line":[83,17,83,83]},{"line":[17,83,83,83]}]},{"shapes":[{"rect":[61,61,22,22],"fill":"ink"},{"rect":[61,17,22,22],"fill":"shade"},{"line":[17,17,17,83]},{"line":[17,17,83,17]},{"line":[39,17,39,83]},{"line":[17,39,83,39]},{"line":[61,17,61,83]},{"line":[17,61,83,61]},{"line":[83,17,83,83]},{"line":[17,83,83,83]}]}]},
+      "answer": "D",
+      "explanation": "Dolu xana kənar xanalar üzrə hər addımda saat əqrəbi istiqamətində bir xana, boz xana isə əks istiqamətdə bir xana irəliləyir. Beşinci şəkildə dolu xana sağ aşağı küncə, boz xana isə yuxarı orta xanaya çatır.",
+      "rule": "Bir neçə xana hərəkət edirsə, hər birinin yolunu ayrıca izlə: istiqaməti və addımın uzunluğunu tap."
+    },
+    {
+      "id": "fiqur-003",
+      "type": "fiqur",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "Qanunauyğunluğu müəyyən edin və «?» əvəzinə uyğun variantı seçin.",
+      "figure": {"panels":[{"shapes":[{"circle":[50,50,26]}]},{"shapes":[{"rect":[26,26,48,48],"fill":"ink"}]},{"shapes":[{"poly":[50.0,25.0,76.0,70.0,24.0,70.0],"fill":"shade"}]},{"shapes":[{"rect":[26,26,48,48],"fill":"shade"}]},{"shapes":[{"poly":[50.0,25.0,76.0,70.0,24.0,70.0]}]},{"shapes":[{"circle":[50,50,26],"fill":"ink"}]},{"shapes":[{"poly":[50.0,25.0,76.0,70.0,24.0,70.0],"fill":"ink"}]},{"shapes":[{"circle":[50,50,26],"fill":"shade"}]},"?"],"columns":3,"options":[{"shapes":[{"rect":[26,26,48,48],"fill":"ink"}]},{"shapes":[{"circle":[50,50,26]}]},{"shapes":[{"rect":[26,26,48,48],"fill":"shade"}]},{"shapes":[{"poly":[50.0,25.0,76.0,70.0,24.0,70.0]}]},{"shapes":[{"rect":[26,26,48,48]}]}]},
+      "answer": "E",
+      "explanation": "Hər sətirdə və hər sütunda dairə, kvadrat və üçbucaq bir dəfə gəlir; içi boş, boz və dolu fiqurlar da bir dəfə gəlir. Üçüncü sətirdə və üçüncü sütunda kvadrat və içi boş fiqur çatışmır, deməli cavab içi boş kvadratdır.",
+      "rule": "3×3 matrisdə hər əlamətin sətir və sütunlarda necə paylandığını yoxla və çatışmayan birləşməni tap."
+    },
+    {
+      "id": "fiqur-004",
+      "type": "fiqur",
+      "difficulty": 1,
+      "format": "choice",
+      "stem": "Birinci cütlükdəki qanunauyğunluğa uyğun olaraq «?» əvəzinə uyğun variantı seçin.",
+      "figure": {"panels":[{"shapes":[{"poly":[76.9,23.1,76.9,76.9,23.1,76.9,23.1,23.1]},{"circle":[50,50,17]}]},{"shapes":[{"circle":[50,50,38]},{"poly":[62.0,38.0,62.0,62.0,38.0,62.0,38.0,38.0]}]},{"shapes":[{"poly":[50.0,12.0,82.9,69.0,17.1,69.0]},{"poly":[50.0,33.0,66.2,44.7,60.0,63.8,40.0,63.8,33.8,44.7]}]},"?"],"columns":2,"arrows":true,"options":[{"shapes":[{"poly":[50.0,12.0,86.1,38.3,72.3,80.7,27.7,80.7,13.9,38.3]},{"poly":[50.0,33.0,64.7,58.5,35.3,58.5]}]},{"shapes":[{"poly":[50.0,12.0,82.9,69.0,17.1,69.0]},{"poly":[50.0,33.0,66.2,44.7,60.0,63.8,40.0,63.8,33.8,44.7]}]},{"shapes":[{"poly":[50.0,12.0,86.1,38.3,72.3,80.7,27.7,80.7,13.9,38.3]},{"poly":[62.0,38.0,62.0,62.0,38.0,62.0,38.0,38.0]}]},{"shapes":[{"circle":[50,50,38]},{"poly":[50.0,33.0,64.7,58.5,35.3,58.5]}]},{"shapes":[{"poly":[76.9,23.1,76.9,76.9,23.1,76.9,23.1,23.1]},{"poly":[50.0,33.0,64.7,58.5,35.3,58.5]}]}]},
+      "answer": "A",
+      "explanation": "Birinci cütlükdə daxili və xarici fiqurlar yer dəyişir: kvadratın içindəki dairə xaricə çıxır, kvadrat isə içəri keçir. Eyni qaydanı tətbiq etdikdə üçbucağın içindəki beşbucaq xaricə, üçbucaq isə içəri keçir.",
+      "rule": "Fiqur analogiyasında birinci cütlükdə nəyin dəyişdiyini (yer, ölçü, rəng, say) tap və yalnız onu ikinci cütlüyə tətbiq et."
+    },
+    {
+      "id": "fiqur-005",
+      "type": "fiqur",
+      "difficulty": 1,
+      "format": "choice",
+      "stem": "Qanunauyğunluğu müəyyən edin və «?» əvəzinə uyğun variantı seçin.",
+      "figure": {"panels":[{"shapes":[{"poly":[50.0,18.0,68.0,40.0,57.0,40.0,57.0,80.0,43.0,80.0,43.0,40.0,32.0,40.0]},{"circle":[12,9,3.5],"fill":"ink"}]},{"shapes":[{"poly":[72.6,27.4,69.8,55.7,62.0,47.9,33.7,76.2,23.8,66.3,52.1,38.0,44.3,30.2]},{"circle":[12,9,3.5],"fill":"ink"},{"circle":[22,9,3.5],"fill":"ink"}]},{"shapes":[{"poly":[82.0,50.0,60.0,68.0,60.0,57.0,20.0,57.0,20.0,43.0,60.0,43.0,60.0,32.0]},{"circle":[12,9,3.5],"fill":"ink"},{"circle":[22,9,3.5],"fill":"ink"},{"circle":[32,9,3.5],"fill":"ink"}]},"?"],"arrows":true,"options":[{"shapes":[{"poly":[72.6,72.6,44.3,69.8,52.1,62.0,23.8,33.7,33.7,23.8,62.0,52.1,69.8,44.3]},{"circle":[12,9,3.5],"fill":"ink"},{"circle":[22,9,3.5],"fill":"ink"},{"circle":[32,9,3.5],"fill":"ink"}]},{"shapes":[{"poly":[50.0,82.0,32.0,60.0,43.0,60.0,43.0,20.0,57.0,20.0,57.0,60.0,68.0,60.0]},{"circle":[12,9,3.5],"fill":"ink"},{"circle":[22,9,3.5],"fill":"ink"},{"circle":[32,9,3.5],"fill":"ink"},{"circle":[42,9,3.5],"fill":"ink"}]},{"shapes":[{"poly":[82.0,50.0,60.0,68.0,60.0,57.0,20.0,57.0,20.0,43.0,60.0,43.0,60.0,32.0]},{"circle":[12,9,3.5],"fill":"ink"},{"circle":[22,9,3.5],"fill":"ink"},{"circle":[32,9,3.5],"fill":"ink"},{"circle":[42,9,3.5],"fill":"ink"}]},{"shapes":[{"poly":[72.6,72.6,44.3,69.8,52.1,62.0,23.8,33.7,33.7,23.8,62.0,52.1,69.8,44.3]},{"circle":[12,9,3.5],"fill":"ink"},{"circle":[22,9,3.5],"fill":"ink"},{"circle":[32,9,3.5],"fill":"ink"},{"circle":[42,9,3.5],"fill":"ink"}]},{"shapes":[{"poly":[27.4,27.4,55.7,30.2,47.9,38.0,76.2,66.3,66.3,76.2,38.0,47.9,30.2,55.7]},{"circle":[12,9,3.5],"fill":"ink"},{"circle":[22,9,3.5],"fill":"ink"},{"circle":[32,9,3.5],"fill":"ink"},{"circle":[42,9,3.5],"fill":"ink"}]}]},
+      "answer": "D",
+      "explanation": "Ox hər addımda saat əqrəbi istiqamətində 45° dönür: yuxarı, sağa-yuxarı, sağa. Növbəti addımda sağa-aşağı göstərməlidir. Nöqtələrin sayı hər dəfə bir artır: 1, 2, 3, deməli 4 nöqtə olmalıdır.",
+      "rule": "İki əlamət birlikdə dəyişirsə (istiqamət və say), hər birini ayrıca izlə və yalnız hər ikisinə uyğun variantı seç."
+    },
+    {
+      "id": "fiqur-006",
+      "type": "fiqur",
+      "difficulty": 3,
+      "format": "choice",
+      "stem": "Qanunauyğunluğu müəyyən edin və «?» əvəzinə uyğun variantı seçin.",
+      "figure": {"panels":[{"shapes":[{"line":[25,25,75,75]},{"line":[25,25,75,25]}]},{"shapes":[{"line":[75,25,75,75]},{"line":[25,25,75,25]}]},{"shapes":[{"line":[25,25,75,75]},{"line":[75,25,75,75]}]},{"shapes":[{"line":[25,50,75,50]},{"line":[25,25,25,75]}]},{"shapes":[{"line":[25,50,75,50]},{"line":[50,25,50,75]}]},{"shapes":[{"line":[25,25,25,75]},{"line":[50,25,50,75]}]},{"shapes":[{"line":[25,75,75,75]},{"line":[75,25,25,75]},{"line":[50,25,50,75]}]},{"shapes":[{"line":[75,25,25,75]},{"line":[75,25,75,75]}]},"?"],"columns":3,"options":[{"shapes":[{"line":[25,75,75,75]},{"line":[75,25,25,75]},{"line":[75,25,75,75]},{"line":[50,25,50,75]}]},{"shapes":[{"line":[75,25,25,75]}]},{"shapes":[{"line":[25,75,75,75]},{"line":[75,25,75,75]},{"line":[50,25,50,75]}]},{"shapes":[{"line":[25,75,75,75]},{"line":[50,25,50,75]}]},{"shapes":[{"line":[75,25,75,75]},{"line":[25,25,75,25]},{"line":[50,25,50,75]}]}]},
+      "answer": "C",
+      "explanation": "Hər sətirdə üçüncü şəkil ilk iki şəklin üst-üstə qoyulmasından alınır: hər iki şəkildə olan xətlər silinir, yalnız birində olan xətlər qalır. Üçüncü sətirdə hər iki şəkildə olan diaqonal silinir; alt xətt, şaquli orta xətt və sağ xətt qalır.",
+      "rule": "Üst-üstə qoyma qaydasında üç ehtimalı yoxla: bütün xətlər qalır, yalnız ortaq xətlər qalır, yoxsa ortaq xətlər silinir."
+    },
+    {
+      "id": "fiqur-007",
+      "type": "fiqur",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "Hansı fiqur digərlərindən fərqlənir?",
+      "figure": {"panels":[],"options":[{"shapes":[{"poly":[82.0,64.0,82.0,34.0,70.0,34.0,70.0,52.0,56.0,52.0,56.0,38.0,44.0,38.0,44.0,52.0,18.0,52.0,18.0,64.0]}]},{"shapes":[{"poly":[82.0,36.0,82.0,66.0,70.0,66.0,70.0,48.0,56.0,48.0,56.0,62.0,44.0,62.0,44.0,48.0,18.0,48.0,18.0,36.0]}]},{"shapes":[{"poly":[36.0,18.0,66.0,18.0,66.0,30.0,48.0,30.0,48.0,44.0,62.0,44.0,62.0,56.0,48.0,56.0,48.0,82.0,36.0,82.0]}]},{"shapes":[{"poly":[18.0,64.0,18.0,34.0,30.0,34.0,30.0,52.0,44.0,52.0,44.0,38.0,56.0,38.0,56.0,52.0,82.0,52.0,82.0,64.0]}]},{"shapes":[{"poly":[64.0,82.0,34.0,82.0,34.0,70.0,52.0,70.0,52.0,56.0,38.0,56.0,38.0,44.0,52.0,44.0,52.0,18.0,64.0,18.0]}]}]},
+      "answer": "A",
+      "explanation": "B, C, D və E variantları eyni fiqurun müxtəlif bucaqlar altında döndərilmiş vəziyyətləridir. A variantı isə bu fiqurun güzgü əksidir: onu müstəvidə nə qədər döndərsək də, digərləri ilə üst-üstə düşmür.",
+      "rule": "Döndərmə ilə güzgü əksini ayırmaq üçün fiqurun asimmetrik hissəsinə bax: döndərəndə qollar həmişə eyni tərəfdə qalır, güzgüdə isə yer dəyişir."
+    },
+    {
+      "id": "fiqur-008",
+      "type": "fiqur",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "Birinci cütlükdəki qanunauyğunluğa uyğun olaraq «?» əvəzinə uyğun variantı seçin.",
+      "figure": {"panels":[{"shapes":[{"poly":[32.0,18.0,40.0,18.0,40.0,24.0,72.0,36.0,40.0,48.0,40.0,82.0,32.0,82.0]}]},{"shapes":[{"poly":[82.0,32.0,82.0,40.0,76.0,40.0,64.0,72.0,52.0,40.0,18.0,40.0,18.0,32.0],"fill":"ink"}]},{"shapes":[{"poly":[26.0,30.0,56.0,30.0,56.0,46.0,74.0,46.0,74.0,70.0,26.0,70.0]}]},"?"],"columns":2,"arrows":true,"options":[{"shapes":[{"poly":[70.0,26.0,70.0,56.0,54.0,56.0,54.0,74.0,30.0,74.0,30.0,26.0]}]},{"shapes":[{"poly":[30.0,74.0,30.0,44.0,46.0,44.0,46.0,26.0,70.0,26.0,70.0,74.0],"fill":"ink"}]},{"shapes":[{"poly":[74.0,30.0,44.0,30.0,44.0,46.0,26.0,46.0,26.0,70.0,74.0,70.0],"fill":"ink"}]},{"shapes":[{"poly":[74.0,70.0,44.0,70.0,44.0,54.0,26.0,54.0,26.0,30.0,74.0,30.0],"fill":"ink"}]},{"shapes":[{"poly":[70.0,26.0,70.0,56.0,54.0,56.0,54.0,74.0,30.0,74.0,30.0,26.0],"fill":"ink"}]}]},
+      "answer": "E",
+      "explanation": "Birinci cütlükdə fiqur saat əqrəbi istiqamətində 90° dönür və içi doldurulur. İkinci fiqura eyni iki dəyişikliyi tətbiq etmək lazımdır: saat əqrəbi istiqamətində 90° dönmüş, içi dolu fiqur. Əks istiqamətdə dönmüş, içi boş qalmış və ya güzgü əksi olan variantlar səhvdir.",
+      "rule": "Analogiyada birinci cütlükdəki bütün dəyişiklikləri say (dönmə, rəng) və hamısını ikinci fiqura tətbiq et."
+    },
+    {
+      "id": "feza-001",
+      "type": "feza",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "Kvadrat vərəq əvvəlcə qırıq xətt üzrə qatlanıb (sol yarı sağ yarının üstünə), sonra yenə qırıq xətt üzrə qatlanıb (alt yarı üst yarının üstünə) və deşilib. Vərəq açılanda necə görünəcək?",
+      "figure": {"panels":[{"shapes":[{"rect":[15,15,70,70]},{"line":[50,15,50,85],"dash":true}]},{"shapes":[{"rect":[50,15,35,70]},{"line":[50,50,85,50],"dash":true}]},{"shapes":[{"rect":[50,15,35,35]},{"circle":[70,31,4.5],"fill":"ink"}]}],"arrows":true,"options":[{"shapes":[{"rect":[15,15,70,70]},{"circle":[70,31,4.5],"fill":"ink"},{"circle":[30,31,4.5],"fill":"ink"}]},{"shapes":[{"rect":[15,15,70,70]},{"circle":[30,31,4.5],"fill":"ink"},{"circle":[30,69,4.5],"fill":"ink"},{"circle":[70,31,4.5],"fill":"ink"},{"circle":[70,69,4.5],"fill":"ink"}]},{"shapes":[{"rect":[15,15,70,70]},{"circle":[70,31,4.5],"fill":"ink"},{"circle":[70,69,4.5],"fill":"ink"}]},{"shapes":[{"rect":[15,15,70,70]},{"circle":[70,31,4.5],"fill":"ink"},{"circle":[30,69,4.5],"fill":"ink"}]},{"shapes":[{"rect":[15,15,70,70]},{"circle":[60,40,4.5],"fill":"ink"},{"circle":[40,40,4.5],"fill":"ink"},{"circle":[60,60,4.5],"fill":"ink"},{"circle":[40,60,4.5],"fill":"ink"}]}]},
+      "answer": "B",
+      "explanation": "Hər qatlama deşiklərin sayını iki dəfə artırır və onları qat xəttinə görə simmetrik yerləşdirir. İkinci qatı açanda deşik üfüqi xəttə görə əks olunur, birinci qatı açanda isə hər iki deşik şaquli xəttə görə əks olunur. Nəticədə 4 deşik alınır.",
+      "rule": "Qatlanmış vərəqi sondan əvvələ doğru aç: hər açılışda deşikləri qat xəttinə görə güzgü kimi əks etdir."
+    },
+    {
+      "id": "feza-002",
+      "type": "feza",
+      "difficulty": 1,
+      "format": "choice",
+      "stem": "Fiqurun qırıq xətt boyunca qoyulmuş güzgüdəki əksini seçin.",
+      "figure": {"panels":[{"shapes":[{"rect":[10,35,15,15],"fill":"ink"},{"rect":[25,20,15,15],"fill":"ink"},{"rect":[25,35,15,15],"fill":"ink"},{"rect":[40,35,15,15],"fill":"ink"},{"rect":[40,50,15,15],"fill":"ink"},{"rect":[40,65,15,15],"fill":"ink"},{"rect":[55,65,15,15],"fill":"ink"},{"line":[10,20,10,80]},{"line":[10,20,70,20]},{"line":[25,20,25,80]},{"line":[10,35,70,35]},{"line":[40,20,40,80]},{"line":[10,50,70,50]},{"line":[55,20,55,80]},{"line":[10,65,70,65]},{"line":[70,20,70,80]},{"line":[10,80,70,80]},{"line":[88,8,88,92],"dash":true}]}],"options":[{"shapes":[{"rect":[20,35,15,15],"fill":"ink"},{"rect":[35,20,15,15],"fill":"ink"},{"rect":[35,35,15,15],"fill":"ink"},{"rect":[50,35,15,15],"fill":"ink"},{"rect":[50,50,15,15],"fill":"ink"},{"rect":[50,65,15,15],"fill":"ink"},{"rect":[65,65,15,15],"fill":"ink"},{"line":[20,20,20,80]},{"line":[20,20,80,20]},{"line":[35,20,35,80]},{"line":[20,35,80,35]},{"line":[50,20,50,80]},{"line":[20,50,80,50]},{"line":[65,20,65,80]},{"line":[20,65,80,65]},{"line":[80,20,80,80]},{"line":[20,80,80,80]}]},{"shapes":[{"rect":[20,20,15,15],"fill":"ink"},{"rect":[35,20,15,15],"fill":"ink"},{"rect":[35,35,15,15],"fill":"ink"},{"rect":[35,50,15,15],"fill":"ink"},{"rect":[50,50,15,15],"fill":"ink"},{"rect":[50,65,15,15],"fill":"ink"},{"rect":[65,50,15,15],"fill":"ink"},{"line":[20,20,20,80]},{"line":[20,20,80,20]},{"line":[35,20,35,80]},{"line":[20,35,80,35]},{"line":[50,20,50,80]},{"line":[20,50,80,50]},{"line":[65,20,65,80]},{"line":[20,65,80,65]},{"line":[80,20,80,80]},{"line":[20,80,80,80]}]},{"shapes":[{"rect":[20,50,15,15],"fill":"ink"},{"rect":[20,65,15,15],"fill":"ink"},{"rect":[35,50,15,15],"fill":"ink"},{"rect":[50,20,15,15],"fill":"ink"},{"rect":[50,35,15,15],"fill":"ink"},{"rect":[50,50,15,15],"fill":"ink"},{"rect":[65,35,15,15],"fill":"ink"},{"line":[20,20,20,80]},{"line":[20,20,80,20]},{"line":[35,20,35,80]},{"line":[20,35,80,35]},{"line":[50,20,50,80]},{"line":[20,50,80,50]},{"line":[65,20,65,80]},{"line":[20,65,80,65]},{"line":[80,20,80,80]},{"line":[20,80,80,80]}]},{"shapes":[{"rect":[20,65,15,15],"fill":"ink"},{"rect":[35,35,15,15],"fill":"ink"},{"rect":[35,50,15,15],"fill":"ink"},{"rect":[35,65,15,15],"fill":"ink"},{"rect":[50,20,15,15],"fill":"ink"},{"rect":[50,35,15,15],"fill":"ink"},{"rect":[65,35,15,15],"fill":"ink"},{"line":[20,20,20,80]},{"line":[20,20,80,20]},{"line":[35,20,35,80]},{"line":[20,35,80,35]},{"line":[50,20,50,80]},{"line":[20,50,80,50]},{"line":[65,20,65,80]},{"line":[20,65,80,65]},{"line":[80,20,80,80]},{"line":[20,80,80,80]}]},{"shapes":[{"rect":[20,50,15,15],"fill":"ink"},{"rect":[35,50,15,15],"fill":"ink"},{"rect":[35,65,15,15],"fill":"ink"},{"rect":[50,20,15,15],"fill":"ink"},{"rect":[50,35,15,15],"fill":"ink"},{"rect":[50,50,15,15],"fill":"ink"},{"rect":[65,20,15,15],"fill":"ink"},{"line":[20,20,20,80]},{"line":[20,20,80,20]},{"line":[35,20,35,80]},{"line":[20,35,80,35]},{"line":[50,20,50,80]},{"line":[20,50,80,50]},{"line":[65,20,65,80]},{"line":[20,65,80,65]},{"line":[80,20,80,80]},{"line":[20,80,80,80]}]}]},
+      "answer": "D",
+      "explanation": "Şaquli güzgüdə sağ və sol yer dəyişir, yuxarı və aşağı isə dəyişmir: birinci sütun dördüncü, ikinci sütun üçüncü olur. Fiquru döndərmək güzgü əksi vermir.",
+      "rule": "Şaquli güzgüdə yalnız sağ-sol dəyişir; döndərilmiş fiquru güzgü əksi ilə qarışdırma."
+    },
+    {
+      "id": "feza-003",
+      "type": "feza",
+      "difficulty": 3,
+      "format": "match",
+      "stem": "Yuxarıdakı şəkildə 7 kvadrat xətlərlə birləşdirilib. Aşağıdakı şəkil eyni fiqurdur: kvadratların yeri dəyişib, amma heç bir xətt qırılmayıb və yeni xətt əlavə olunmayıb. X və Y hansı kvadratlardır? Uyğunluğu qurun.",
+      "rows": [
+        "X",
+        "Y"
+      ],
+      "options": [
+        "L",
+        "M",
+        "N",
+        "R",
+        "T"
+      ],
+      "figure": {"panels":[{"shapes":[{"line":[22,22,75,14]},{"line":[22,22,172,92]},{"line":[75,14,100,98]},{"line":[128,14,100,98]},{"line":[128,14,28,90]},{"line":[180,24,172,92]},{"line":[180,24,28,90]},{"line":[172,92,100,98]},{"line":[100,98,28,90]},{"rect":[14,14,16,16],"fill":"paper"},{"text":[22,22],"v":"K","size":10},{"rect":[67,6,16,16],"fill":"paper"},{"text":[75,14],"v":"L","size":10},{"rect":[120,6,16,16],"fill":"paper"},{"text":[128,14],"v":"M","size":10},{"rect":[172,16,16,16],"fill":"paper"},{"text":[180,24],"v":"N","size":10},{"rect":[164,84,16,16],"fill":"paper"},{"text":[172,92],"v":"P","size":10},{"rect":[92,90,16,16],"fill":"paper"},{"text":[100,98],"v":"R","size":10},{"rect":[20,82,16,16],"fill":"paper"},{"text":[28,90],"v":"T","size":10}],"w":200,"h":112},{"shapes":[{"line":[172,92,180,24]},{"line":[172,92,128,14]},{"line":[180,24,28,90]},{"line":[75,14,28,90]},{"line":[75,14,22,22]},{"line":[100,98,128,14]},{"line":[100,98,22,22]},{"line":[128,14,28,90]},{"line":[28,90,22,22]},{"rect":[164,84,16,16],"fill":"paper"},{"rect":[172,16,16,16],"fill":"paper"},{"rect":[67,6,16,16],"fill":"paper"},{"text":[75,14],"v":"Y","size":10},{"rect":[92,90,16,16],"fill":"paper"},{"text":[100,98],"v":"X","size":10},{"rect":[120,6,16,16],"fill":"paper"},{"rect":[20,82,16,16],"fill":"paper"},{"rect":[14,14,16,16],"fill":"paper"}],"w":200,"h":112}],"columns":1},
+      "answer": "c;b",
+      "explanation": "X-in 2 bağı var, qonşularının bağ sayı isə 3, 3. İlk şəkildə bu xüsusiyyət yalnız N kvadratında var. Y-in 2 bağı var, qonşularının bağ sayı isə 3, 4. İlk şəkildə bu xüsusiyyət yalnız M kvadratında var.",
+      "rule": "Fiqur deformasiya olunanda yalnız bağlar qalır: hər kvadratın bağ sayını və qonşularının bağ sayını müqayisə et."
+    },
+    {
+      "id": "feza-004",
+      "type": "feza",
+      "difficulty": 3,
+      "format": "choice",
+      "stem": "Kvadrat vərəq qırıq xətt üzrə qatlanıb (aşağı sol üçbucaq yuxarı sağ üçbucağın üstünə) və iki yerdən deşilib. Vərəq açılanda necə görünəcək?",
+      "figure": {"panels":[{"shapes":[{"rect":[15,15,70,70]},{"line":[15,15,85,85],"dash":true}]},{"shapes":[{"poly":[15,15,85,15,85,85]},{"circle":[40,24,4.5],"fill":"ink"},{"circle":[68,42,4.5],"fill":"ink"}]}],"arrows":true,"options":[{"shapes":[{"rect":[15,15,70,70]},{"circle":[40,24,4.5],"fill":"ink"},{"circle":[68,42,4.5],"fill":"ink"},{"circle":[60,24,4.5],"fill":"ink"},{"circle":[32,42,4.5],"fill":"ink"}]},{"shapes":[{"rect":[15,15,70,70]},{"circle":[40,24,4.5],"fill":"ink"},{"circle":[68,42,4.5],"fill":"ink"},{"circle":[24,40,4.5],"fill":"ink"},{"circle":[42,68,4.5],"fill":"ink"}]},{"shapes":[{"rect":[15,15,70,70]},{"circle":[40,24,4.5],"fill":"ink"},{"circle":[68,42,4.5],"fill":"ink"},{"circle":[40,76,4.5],"fill":"ink"},{"circle":[68,58,4.5],"fill":"ink"}]},{"shapes":[{"rect":[15,15,70,70]},{"circle":[40,24,4.5],"fill":"ink"},{"circle":[68,42,4.5],"fill":"ink"},{"circle":[76,60,4.5],"fill":"ink"},{"circle":[58,32,4.5],"fill":"ink"}]},{"shapes":[{"rect":[15,15,70,70]},{"circle":[40,24,4.5],"fill":"ink"},{"circle":[68,42,4.5],"fill":"ink"}]}]},
+      "answer": "B",
+      "explanation": "Vərəqi açanda hər deşik qat xəttinə, yəni diaqonala görə güzgü kimi əks olunur. Diaqonal sol yuxarı küncdən sağ aşağı küncə gedir, ona görə yeni deşiklər aşağı sol üçbucaqda, diaqonaldan eyni məsafədə yerləşir. Nəticədə 4 deşik alınır.",
+      "rule": "Qatlanmış vərəqi sondan əvvələ doğru aç: hər açılışda deşikləri qat xəttinə görə güzgü kimi əks etdir."
+    },
+    {
+      "id": "feza-005",
+      "type": "feza",
+      "difficulty": 3,
+      "format": "choice",
+      "stem": "Şəkildə kubun açılışı verilib. Kub yığılanda 2 nömrəli üzün qarşısında hansı üz olacaq?",
+      "options": [
+        "1",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "figure": {"panels":[{"shapes":[{"rect":[40,10,20,20]},{"text":[50.0,20.0],"v":"1","size":11},{"rect":[60,10,20,20]},{"text":[70.0,20.0],"v":"2","size":11},{"rect":[20,30,20,20]},{"text":[30.0,40.0],"v":"3","size":11},{"rect":[40,30,20,20]},{"text":[50.0,40.0],"v":"4","size":11},{"rect":[40,50,20,20]},{"text":[50.0,60.0],"v":"5","size":11},{"rect":[40,70,20,20]},{"text":[50.0,80.0],"v":"6","size":11}]}]},
+      "answer": "B",
+      "explanation": "1, 4, 5 və 6 nömrəli üzlər kubu zolaq kimi əhatə edir: zolaqda aralarında bir üz olanlar qarşı-qarşıya düşür (1 və 5, 4 və 6). Qalan iki üz — 2 və 3 — bu zolağın iki yan tərəfini bağlayır, ona görə onlar da qarşı-qarşıyadır.",
+      "rule": "Açılışda bir sırada dörd kvadrat varsa, aralarında bir kvadrat olanlar qarşı-qarşıya olur; zolaqdan kənardakı iki kvadrat da bir-birinin qarşısına düşür."
+    },
+    {
+      "id": "feza-006",
+      "type": "feza",
+      "difficulty": 2,
+      "format": "choice",
+      "stem": "Şəkildə əqrəbli saatın güzgüdəki əksi göstərilib (qısa əqrəb saatı, uzun əqrəb dəqiqəni göstərir). Əslində saat neçədir?",
+      "options": [
+        "2:40",
+        "10:20",
+        "9:20",
+        "3:20",
+        "9:40"
+      ],
+      "figure": {"panels":[{"shapes":[{"circle":[50,50,40]},{"line":[50.0,20.0,50.0,10.0]},{"line":[67.0,20.6,70.0,15.4]},{"line":[79.4,33.0,84.6,30.0]},{"line":[80.0,50.0,90.0,50.0]},{"line":[79.4,67.0,84.6,70.0]},{"line":[67.0,79.4,70.0,84.6]},{"line":[50.0,80.0,50.0,90.0]},{"line":[33.0,79.4,30.0,84.6]},{"line":[20.6,67.0,15.4,70.0]},{"line":[20.0,50.0,10.0,50.0]},{"line":[20.6,33.0,15.4,30.0]},{"line":[33.0,20.6,30.0,15.4]},{"line":[50,50,69.7,46.5]},{"line":[50,50,22.3,66.0]},{"circle":[50,50,2.5],"fill":"ink"}]}]},
+      "answer": "C",
+      "explanation": "Güzgüdə əqrəblərin vəziyyəti sağdan sola çevrilir. Şəkildə saat 2:40 kimi görünür; əsl vaxtı tapmaq üçün onu 12:00-dan çıxmaq lazımdır: 12:00 − 2:40 = 9:20. Yoxlama: 9:20-də dəqiqə əqrəbi 4-ü, saat əqrəbi 9 ilə 10 arasını göstərir; güzgüdə onlar 8-in və 2 ilə 3 arasının yerinə düşür.",
+      "rule": "Güzgüdəki saatı oxumaq üçün göründüyü vaxtı 12:00-dan çıx."
+    }
+  ]
+}
