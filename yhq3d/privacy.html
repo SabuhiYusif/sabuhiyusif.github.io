@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Məxfilik Siyasəti / Privacy Policy — YHQ 3D: Sürücü Gözü</title>
+  <meta name="description" content="YHQ 3D: Sürücü Gözü (com.sabuhi.yhq3d) tətbiqinin məxfilik siyasəti — 100% oflayn, sıfır məlumat toplanması, sıfır reklam, sıfır izləyici.">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --navy: #0f172a;
+      --navy-mid: #1e293b;
+      --accent: #ea580c;
+      --accent-soft: #fff7ed;
+      --accent-border: #fed7aa;
+      --ok: #15803d;
+      --ok-bg: #dcfce7;
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #172554 55%, var(--accent) 100%);
+      color: #ffffff;
+      padding: 40px 20px 36px;
+    }
+
+    .hero-inner {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(26px, 4.5vw, 36px);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-meta {
+      margin: 0 0 20px;
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 15px;
+    }
+
+    .hero-meta code {
+      background: rgba(15, 23, 42, 0.45);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13.5px;
+      color: #fde68a;
+    }
+
+    .lang-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .lang-nav a {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      color: #ffffff;
+      background: rgba(15, 23, 42, 0.38);
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 14px;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+
+    .lang-nav a:hover {
+      background: rgba(255, 255, 255, 0.22);
+      transform: translateY(-1px);
+    }
+
+    main {
+      max-width: 820px;
+      margin: -18px auto 48px;
+      padding: 0 16px;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .pill-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+    }
+
+    .pill-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--ok);
+      background: var(--ok-bg);
+      padding: 2px 9px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .pill-card strong {
+      display: block;
+      font-size: 15px;
+      margin-bottom: 4px;
+      color: var(--text);
+    }
+
+    .pill-card span {
+      display: block;
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: clamp(22px, 4vw, 34px);
+      margin-bottom: 24px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+    }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 14px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header h2 {
+      margin: 0;
+      font-size: 22px;
+      color: var(--navy);
+    }
+
+    .lang-tag {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    h3 {
+      margin: 22px 0 8px;
+      font-size: 17px;
+      color: var(--navy-mid);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text-muted);
+      font-size: 15.5px;
+    }
+
+    ul {
+      margin: 0 0 14px;
+      padding-left: 20px;
+      color: var(--text-muted);
+      font-size: 15.5px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    li strong {
+      color: var(--text);
+    }
+
+    .callout {
+      background: var(--surface-subtle);
+      border-left: 4px solid var(--accent);
+      border-radius: 0 10px 10px 0;
+      padding: 14px 16px;
+      margin: 18px 0 6px;
+      font-size: 14.5px;
+      color: var(--text);
+    }
+
+    .contact-box {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 10px 16px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      border-radius: 10px;
+      font-weight: 600;
+      color: var(--navy);
+      text-decoration: none;
+    }
+
+    .contact-box:hover {
+      background: #ffedd5;
+    }
+
+    footer {
+      max-width: 820px;
+      margin: 0 auto 36px;
+      padding: 0 16px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 13.5px;
+    }
+
+    @media print {
+      .lang-nav {
+        display: none;
+      }
+      .hero {
+        background: #0f172a;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      section.card,
+      .pill-card {
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">YHQ 3D · Məxfilik Siyasəti &amp; Privacy Policy</div>
+      <h1>YHQ 3D: Sürücü Gözü</h1>
+      <p class="hero-meta">
+        Paket / Package ID: <code>com.sabuhi.yhq3d</code> &nbsp;·&nbsp;
+        Son yenilənmə / Last updated: <strong>2026</strong>
+      </p>
+      <nav class="lang-nav" aria-label="Dil seçimi / Language navigation">
+        <a href="#az">Azərbaycanca</a>
+        <a href="#en">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="summary-grid" aria-label="Privacy highlights">
+      <div class="pill-card">
+        <span class="pill-badge">100% Oflayn / Offline</span>
+        <strong>İnternet tələb etmir</strong>
+        <span>No internet connection or network requests at all.</span>
+      </div>
+      <div class="pill-card">
+        <span class="pill-badge">0 Məlumat / Zero Data</span>
+        <strong>Şəxsi məlumat toplanmır</strong>
+        <span>No personal data collected, stored on servers, or shared.</span>
+      </div>
+      <div class="pill-card">
+        <span class="pill-badge">0 Reklam / No Ads</span>
+        <strong>Reklam və izləyici yoxdur</strong>
+        <span>Zero advertisements, analytics SDKs, or third-party trackers.</span>
+      </div>
+      <div class="pill-card">
+        <span class="pill-badge">Yalnız Cihazda / On-Device</span>
+        <strong>Lokal tərəqqi yaddaşı</strong>
+        <span>Your progress stays strictly on your own Android device.</span>
+      </div>
+    </div>
+
+    <!-- AZERBAIJANI SECTION -->
+    <section id="az" class="card" lang="az">
+      <div class="section-header">
+        <h2>Məxfilik Siyasəti</h2>
+        <span class="lang-tag">Azərbaycanca (az-AZ)</span>
+      </div>
+
+      <p>
+        Bu Məxfilik Siyasəti <strong>YHQ 3D: Sürücü Gözü</strong> (paket adı: <code>com.sabuhi.yhq3d</code>)
+        Android tətbiqinə aiddir. İstifadəçi məxfiliyi bizim üçün əsas prinsipdir — tətbiq elə hazırlanıb ki,
+        səndən heç bir şəxsi məlumat toplamadan tam funksional şəkildə işləsin.
+      </p>
+
+      <h3>1. Şəxsi məlumatların toplanmaması</h3>
+      <p>
+        <strong>YHQ 3D</strong> heç bir şəxsi və ya texniki məlumat toplamır, ötürmür və üçüncü tərəflərlə paylaşmır.
+        Tətbiqdən istifadə etmək üçün qeydiyyat, giriş, ad, e-poçt ünvanı, telefon nömrəsi və ya hər hansı
+        hesab məlumatı tələb olunmur.
+      </p>
+
+      <h3>2. 100% oflayn işləmə və sistem icazələri</h3>
+      <p>
+        Tətbiq <strong>tamamilə oflayn</strong> işləyir. 3D səhnələr, situasiyalar və izahlar tətbiqin öz daxilində
+        yerləşdirilib. Tətbiq xarici serverlərlə əlaqə qurmur və internet, məkan (GPS), kamera, mikrofon,
+        kontaktlar və ya fayl sistemi kimi həssas cihaz icazələri tələb etmir.
+      </p>
+
+      <h3>3. Reklamlar və üçüncü tərəf izləyiciləri</h3>
+      <ul>
+        <li><strong>Sıfır reklam:</strong> Tətbiqdə heç bir reklam şəbəkəsi və ya reklam banneri yoxdur.</li>
+        <li><strong>Sıfır analitika və izləyici:</strong> Üçüncü tərəf analitika SDK-ları, reklam ID-si (AAID), kuki (cookie) və ya davranış izləmə vasitələri istifadə olunmur.</li>
+      </ul>
+
+      <h3>4. Məlumatların yalnız cihaz daxilində saxlanması</h3>
+      <p>
+        Tədris tərəqqin (həll etdiyin situasiyalar, səhv etdiklərim siyahısı, imtahan nəticələri, dil və səs
+        tənzimləmələri) yalnız sənin Android cihazının daxili yaddaşında (yerli <code>SharedPreferences</code>)
+        saxlanılır. Bu məlumatlar cihazdan kənara çıxmır və tərtibatçı üçün əlçatan deyil.
+      </p>
+      <p>
+        İstədiyin zaman cihazının tənzimləmələrindən tətbiqin məlumatlarını təmizləməklə və ya tətbiqi silməklə
+        bütün yerli tərəqqi məlumatlarını tamamilə silə bilərsən.
+      </p>
+
+      <h3>5. Uşaqların məxfiliyi</h3>
+      <p>
+        Tətbiq heç bir istifadəçidən, o cümlədən uşaqlardan heç bir şəxsi məlumat toplamadığı üçün bütün yaş
+        qrupları üçün məxfilik baxımından tam təhlükəsizdir.
+      </p>
+
+      <h3>6. Müstəqil tədris tətbiqi barədə qeyd</h3>
+      <div class="callout">
+        <strong>YHQ 3D: Sürücü Gözü</strong> müstəqil tədris simulyatorudur. Tətbiqin heç bir dövlət qurumu,
+        Daxili İşlər Nazirliyi və ya Baş Dövlət Yol Polisi İdarəsi (BDYPİ) ilə rəsmi əlaqəsi yoxdur.
+      </div>
+
+      <h3>7. Siyasətdə dəyişikliklər</h3>
+      <p>
+        Gələcəkdə bu Məxfilik Siyasəti yenilənərsə, dəyişikliklər bu səhifədə dərc ediləcək və yenilənmə tarixi
+        göstəriləcək.
+      </p>
+
+      <h3>8. Əlaqə</h3>
+      <p>
+        Məxfilik siyasəti və ya tətbiq ilə bağlı hər hansı sualın varsa, tərtibatçı ilə əlaqə saxlaya bilərsən:
+      </p>
+      <a class="contact-box" href="mailto:sabuhiapps@gmail.com">sabuhiapps@gmail.com</a>
+    </section>
+
+    <!-- ENGLISH SECTION -->
+    <section id="en" class="card" lang="en">
+      <div class="section-header">
+        <h2>Privacy Policy</h2>
+        <span class="lang-tag">English</span>
+      </div>
+
+      <p>
+        This Privacy Policy applies to the Android application <strong>YHQ 3D: Sürücü Gözü</strong>
+        (package ID: <code>com.sabuhi.yhq3d</code>). Your privacy is built into the app by design:
+        <strong>YHQ 3D</strong> works completely offline and collects zero personal data.
+      </p>
+
+      <h3>1. Zero Personal Data Collection</h3>
+      <p>
+        <strong>YHQ 3D</strong> does not collect, store on external servers, transmit, or share any personal
+        or device data. No account registration, login, name, email address, phone number, or personal profile
+        is required or requested at any time.
+      </p>
+
+      <h3>2. 100% Offline Operation &amp; Permissions</h3>
+      <p>
+        All 3D scenarios, graphics, and explanations are bundled directly inside the app. The app operates
+        <strong>100% offline</strong>, makes no network requests, and requests no sensitive Android permissions
+        (no internet access, location, camera, microphone, contacts, or storage access).
+      </p>
+
+      <h3>3. No Ads &amp; No Third-Party Trackers</h3>
+      <ul>
+        <li><strong>Zero advertisements:</strong> The app contains no ad networks, banners, or sponsored content.</li>
+        <li><strong>Zero third-party trackers:</strong> The app includes no third-party analytics SDKs, crash-reporting trackers, advertising IDs, or behavioral tracking technologies.</li>
+      </ul>
+
+      <h3>4. On-Device Local Storage Only</h3>
+      <p>
+        Your learning progress (completed scenarios, missed-questions review list, exam results, and app settings
+        such as language or sound preferences) is stored exclusively on your own device using local Android
+        storage (<code>SharedPreferences</code>). This data never leaves your device and cannot be accessed by
+        the developer.
+      </p>
+      <p>
+        You can delete all locally saved progress at any time by clearing the app's storage in your Android
+        device settings or uninstalling the app.
+      </p>
+
+      <h3>5. Children's Privacy</h3>
+      <p>
+        Because <strong>YHQ 3D</strong> collects no personal information from anyone, it does not knowingly
+        or unknowingly collect personal information from children under 13 (or the applicable age of digital
+        consent in your jurisdiction).
+      </p>
+
+      <h3>6. Independent Educational Disclaimer</h3>
+      <div class="callout">
+        <strong>YHQ 3D: Sürücü Gözü</strong> is an independent educational traffic-rules simulator. It is not
+        affiliated with, endorsed by, or officially connected to any government agency, the Ministry of Internal
+        Affairs, or the Main State Traffic Police Department (BDYPİ).
+      </div>
+
+      <h3>7. Changes to This Policy</h3>
+      <p>
+        If this Privacy Policy is updated in the future, the revised version will be posted on this page with
+        an updated revision date.
+      </p>
+
+      <h3>8. Contact Us</h3>
+      <p>
+        If you have any questions regarding this Privacy Policy or the application, please contact the developer:
+      </p>
+      <a class="contact-box" href="mailto:sabuhiapps@gmail.com">sabuhiapps@gmail.com</a>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 YHQ 3D (<code>com.sabuhi.yhq3d</code>) &nbsp;·&nbsp; Contact: <a href="mailto:sabuhiapps@gmail.com" style="color:inherit;">sabuhiapps@gmail.com</a>
+  </footer>
+
+</body>
+</html>
